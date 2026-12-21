@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.4](https://github.com/SalZaki/finnhub-mcp/compare/v1.21.3...v1.21.4) (2026-12-21)
+
+
+### 👷 CI/CD
+
+* bump the github-actions group across 1 directory with 6 updates ([#584](https://github.com/SalZaki/finnhub-mcp/issues/584)) ([5d1a001](https://github.com/SalZaki/finnhub-mcp/commit/5d1a001609338616c8ab0557acac396207e16cae))
+
 ## [1.21.3](https://github.com/SalZaki/finnhub-mcp/compare/v1.21.2...v1.21.3) (2026-08-25)
 
 
